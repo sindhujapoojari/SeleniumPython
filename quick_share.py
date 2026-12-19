@@ -10,7 +10,7 @@ options = UiAutomator2Options()
 options.platform_name = "Android"
 options.automation_name = "UiAutomator2"
 options.device_name = "Pixel 10"
-options.udid = "4B221FDCR0007Y"
+options.udid = "ABC123456789"
 options.no_reset = True
 
 driver = webdriver.Remote(
